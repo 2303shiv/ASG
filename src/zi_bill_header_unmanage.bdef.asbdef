@@ -1,0 +1,27 @@
+unmanaged implementation in class zbp_i_bill_header_unmanage unique;
+strict ( 2 );
+
+define behavior for ZI_BILL_HEADER_UNMANAGE //alias <alias_name>
+//late numbering
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly : update ) BillDate;
+  association _item { create; }
+}
+
+define behavior for ZI_BILL_ITEM_UNMANAE //alias <alias_name>
+//late numbering
+lock dependent by _header
+authorization dependent by _header
+//etag master <field_name>
+{
+  update;
+  delete;
+  field ( readonly ) BillDetailId, BillId , BillDate;
+  association _header ;
+}

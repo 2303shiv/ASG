@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for Phrmacy Billing'
+define service ZSD_Phrmacy_Bill {
+  expose ZDD_Phrmacy_bill_projection;
+}

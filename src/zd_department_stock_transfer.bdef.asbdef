@@ -1,0 +1,65 @@
+managed implementation in class zbp_d_department_stock_transfe unique;
+strict ( 2 );
+
+define behavior for ZD_Department_stock_transfer //alias <alias_name>
+persistent table zdepartmet_stock
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  //  field ( readonly ) PK_TranID, PK_TransferDetailID, FK_BranchID;
+
+  mapping for zdepartmet_stock
+    {
+      PK_TranID            = pk_tranid;
+      PK_TransferDetailID  = pk_transferdetailid;
+      FK_BranchID          = fk_branchid;
+      Transferno           = transferno;
+      FormattedTransferNo  = formattedtransferno;
+      TransferType         = transfertype;
+      TransferDate         = transferdate;
+      FromBillingCompanyID = frombillingcompanyid;
+      FromCompany          = fromcompany;
+      FromBranchID         = frombranchid;
+      FromBranch           = frombranch;
+      FromStoreDeptID      = fromstoredeptid;
+      FromStoreDeptName    = fromstoredeptname;
+      ToBillingCompanyID   = tobillingcompanyid;
+      ToCompany            = tocompany;
+      TobranchID           = tobranchid;
+      Tobranch             = tobranch;
+      ToStoreDeptID        = tostoredeptid;
+      ToStoreDeptName      = tostoredeptname;
+      PK_ItemId            = pk_itemid;
+      ItemCode             = itemcode;
+      SAPItemCode          = sapitemcode;
+      Itemname             = itemname;
+      Batchid              = batchid;
+      BatchNo              = batchno;
+      ExpDate              = expdate;
+      IOLModel             = iolmodel;
+      IOLPower             = iolpower;
+      Issuedqty            = issuedqty;
+      Price                 = price;
+      Mrp                  = mrp;
+      Total                = total;
+      GSTPer               = gstper;
+      Gstamount            = gstamount;
+      Netamount            = netamount;
+      IsApproved           = isapproved;
+      Accepted             = accepted;
+      IsRejected           = isrejected;
+      Fromcompanycode      = fromcompanycode;
+      Fromplant            = fromplant;
+      Fromstorageloc       = fromstorageloc;
+      Tocompanycode        = tocompanycode;
+      Toplant              = toplant;
+      Tostorageloc         = tostorageloc;
+      Business_Place = business_place;
+      Section_Code = section_code;
+    }
+
+}

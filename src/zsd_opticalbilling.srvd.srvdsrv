@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for Optical Billing'
+define service ZSD_OPticalBilling {
+  expose ZDD_OPTBILLING_Projection;
+}

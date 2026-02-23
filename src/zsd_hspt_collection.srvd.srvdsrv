@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Defination of Hospital collection'
+define service ZSD_HSPT_COLLECTION {
+  expose ZDD_HSTP_COLLECTION_PROJECTION;
+}

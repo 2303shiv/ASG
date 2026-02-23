@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for Po rerutn'
+define service ZSD_PO_RETURN {
+  expose ZP_PO_RETURN;
+}

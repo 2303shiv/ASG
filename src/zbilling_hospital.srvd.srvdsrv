@@ -1,0 +1,4 @@
+@EndUserText.label: 'Billing hospital Service'
+define service Zbilling_hospital {
+  expose Zbilling_hospital_projection;
+}

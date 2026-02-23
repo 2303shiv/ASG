@@ -1,0 +1,5 @@
+@EndUserText.label: 'Deep structure entity for hospital'
+define service ZSD_Hospital_deep {
+  expose ZI_BILL_HEADER as header;
+  expose ZI_BILL_ITEM   as item;
+}

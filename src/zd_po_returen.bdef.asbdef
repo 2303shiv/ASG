@@ -1,0 +1,49 @@
+managed implementation in class zbp_d_po_returen unique;
+strict ( 2 );
+
+define behavior for ZD_PO_RETUREN //alias <alias_name>
+persistent table zpo_returen
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  //  field ( readonly ) PkPurchasereturndetailid, PK_PurchaseReturnId, PK_SupplierId;
+  mapping for zpo_returen
+    {
+      PkPurchasereturndetailid = pk_purchasereturndetailid;
+      PK_PurchaseReturnId      = pk_purchasereturnid;
+      PK_SupplierId            = supplierid;
+      SapPoNo                  = sap_po_no;
+      SapPoItem                = sap_po_item;
+      SupplierName             = suppliername;
+      FK_BillingCompanyId      = company_id;
+      FK_BranchId              = branch_id;
+      BranchName               = branch_name;
+      SapSupplierId            = sap_supplier_id;
+      PurchaseReturnDate       = returndate;
+      ReturnedBy               = returnedby;
+      PK_ItemId                = item_id;
+      ItemGroup                = itemgroup;
+      ItemCode                 = itemcode;
+      ItemName                 = itemname;
+      ItemType                 = itemtype;
+      SAPItemCode              = sapitem_code;
+      BatchNo                  = batchno;
+      ExpDate                  = expdate;
+      IOLModel                 = iolmodel;
+      IOLPower                 = iolpower;
+      ReturnQty                = returnqty;
+      GstPer                   = gstper;
+      GstAmount                = gstamount;
+      BasicAmount              = basic_amount;
+      DiscountAmount           = discount;
+      NetValue                 = net_value;
+      BatchId                  = batch_id;
+      CompanyCode              = companycode;
+      Plant                    = plant;
+    }
+
+}

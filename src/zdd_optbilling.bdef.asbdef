@@ -1,0 +1,100 @@
+managed implementation in class zbp_dd_optbilling unique;
+strict ( 2 );
+
+define behavior for ZDD_OPTBILLING //alias <alias_name>
+persistent table zfi_opt_billing
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  //  field ( readonly ) FkBillid, FkBranchid;
+
+  mapping for zfi_opt_billing
+    {
+      FkBillid               = fk_billid;
+      FkBranchid             = fk_branchid;
+      PK_SalesOrderDetailId  = salesorderdetailid;
+      Itemtype               = item_typ;
+      ItemCode               = item_code;
+      ItemId                 = item_id;
+      eye                    = eye;
+      BillSysId              = bill_sys_id;
+      ItemName               = item_name;
+      Gender                 = gender;
+      Branchname             = branchname;
+      Region                 = region;
+      Billdate               = billdate;
+      Billno                 = billno;
+      Crmid                  = crmid;
+      PkRegid                = pk_regid;
+      Patientname            = patientname;
+      Mobileno               = mobileno;
+      Orderstatus            = orderstatus;
+      Deliverydate           = deliverydate;
+      Deliverymode           = deliverymode;
+      HSNCode                = hsn_code;
+      ServiceCode            = service_code;
+      ServiceName            = service_name;
+      BillTime               = bill_time;
+      Cancelled              = cancelled;
+      PatientID              = patient_id;
+      PatientGSTINNo         = patientgst_in;
+      FK_BillingCompanyId    = billing_company_id;
+      ServiceType            = service_type;
+      SAPItemCode            = sapitem_code;
+      BatchId                = batchid;
+      Cancelleddate          = cancelleddate;
+      Dcdate                 = dcdate;
+      Dcno                   = dcno;
+      Discountreason         = discountreason;
+      FkDoctorid             = fk_doctorid;
+      Doctorname             = doctorname;
+      Remarks                = remarks;
+      Referredby             = referredby;
+      Isclose                = isclose;
+      Orderno                = orderno;
+      Orderdate              = orderdate;
+      Isserviceorder         = isserviceorder;
+      Isreplacement          = isreplacement;
+      Ownframe               = ownframe;
+      Ownlens                = ownlens;
+      Promisdate             = promisdate;
+      Itemgroup              = itemgroup;
+      Itemdescription        = itemdescription;
+      Barcode                = barcode;
+      UnitField              = unit_field;
+      Qty                    = qty;
+      Mrp                    = mrp;
+      Bill_OrderAmount       = bill_orderamount;
+      Bill_Discount          = bill_discount;
+      Bill_GSTAmount         = bill_gstamount;
+      Bill_NetAmount         = bill_netamount;
+      GrossAmount            = gross_amount;
+      TaxableAmount          = taxable_amount;
+      GSTRate                = gst_rate;
+      sgst                   = sgst;
+      cgst                   = cgst;
+      igst                   = igst;
+      TotalGST               = total_gst;
+      TotalSalesIncludingGST = total_sale_inc_gst;
+      CukyField              = cuky_field;
+      Discount               = discount;
+      StateName              = state_name;
+      StateName2             = state_name2;
+      BillCreatedBy          = bill_created_by;
+      LoginBranchID          = login_branchid;
+      Netram_Sys             = netram_sys;
+      Plant                  = plant;
+      Company_Code           = company_code;
+      Business_Place         = business_place;
+      BusinessUnit           = businessunit;
+      Section_Code           = section_code;
+      CreatedBy              = created_by;
+      CreateDate             = create_date;
+    }
+
+
+}

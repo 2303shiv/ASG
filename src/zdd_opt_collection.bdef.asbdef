@@ -1,0 +1,43 @@
+managed implementation in class zbp_dd_opt_collection unique;
+strict ( 2 );
+
+define behavior for ZDD_OPT_COLLECTION //alias <alias_name>
+persistent table zfi_opt_collect
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  //  field ( readonly ) AdvancedId, RegId;
+  mapping for zfi_opt_collect
+    {
+      AdvancedId     = advanced_id;
+      RegId          = reg_id;
+      BillSysId =  billsysid;
+      CollectionDept = collection_dept;
+      BranchId       = branch_id;
+      BillingCompid  = billing_compid;
+      AmountInr      = amount_inr;
+      DepositType    = deposit_type;
+      BillseriesCode = billseries_code;
+      BillseriesName = billseries_name;
+      Paytype        = paytype;
+      Crmid          = crmid;
+      Uhid           = uhid;
+      PatientName    = patient_name;
+      ReferanceNo    = referance_no;
+      Netwr          = netwr;
+      formattedReceiptNo = formattedreceiptno;
+      PaymentDate = paymentdate;
+      Netram_Sys = netram_sys;
+      Plant = plant;
+      Company_Code = company_code;
+      Business_Place = business_place;
+      Section_Code = section_code;
+      CreatedBy   = created_by ;
+      CreateDate  = create_date;
+    }
+
+}

@@ -1,0 +1,69 @@
+managed implementation in class zbp_billing_hospital unique;
+strict ( 2 );
+
+define behavior for Zbilling_hospital //alias <alias_name>
+persistent table zfibill_netram
+lock master
+authorization master ( instance )
+//etag master // { create ;  update ; }
+{
+  create ( authorization : global );
+  update;
+  delete;
+  //  field ( readonly ) BillId, ServiceCode;
+
+  mapping for zfibill_netram
+    {
+      BillDetailId         = billdetailid;
+      BillId               = bill_id;
+      BillSysId            = bill_sys_id;
+      ServiceCode          = service_code;
+      BranchId             = branch_id;
+      BranchName           = branch_name;
+      Region               = region;
+      BillDate             = bill_date;
+      BillNo               = bill_no;
+      CrmId                = crm_id;
+      RegId                = reg_id;
+      FirstName            = first_name;
+      LastName             = last_name;
+      MobileNo             = mobile_no;
+      sex                  = sex;
+      AgeYear              = age_year;
+      Dob                  = dob;
+      DoctorName           = doctor_name;
+      RefType              = ref_type;
+      ReferredByName       = referred_by_name;
+      PartyName            = party_name;
+      PartySubcategory     = party_subcategory;
+      PartyType            = party_type;
+      BillingHead          = billing_head;
+      DiscountReason       = discount_reason;
+      DeptName             = dept_name;
+      CategoryName         = category_name;
+      qty                  = Qty;
+      rate                 = Rate;
+      discount             = Discount;
+      netamt               = NetAmt;
+      bill_discountamount  = Bill_DiscountAmount;
+      bill_netamount       = Bill_NetAmount;
+      bill_insuranceamount = Bill_InsuranceAmount;
+      bill_patientamount   = Bill_PatientAmount;
+      ServiceId            = service_id;
+      ServiceName          = service_name;
+      Messgae              = messgae;
+      Netram_Sys           = netram_sys;
+      Plant                = plant;
+      Company_Code         = company_code;
+      Business_Place       = business_place;
+      Section_Code         = section_code;
+      FormattedBillNo      = formattedbillno;
+      UHID                 = uhid;
+      BusinessUnit         = businessunit;
+      DiscountType         = discounttype;
+      CreatedBy            = created_by;
+      CreateDate           = create_date;
+    }
+
+}
+//}

@@ -1,0 +1,42 @@
+managed implementation in class zbp_dd_prmy_collection unique;
+strict ( 2 );
+
+define behavior for ZDD_PRMY_COLLECTION //alias <alias_name>
+persistent table zfi_prmy_collect
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  //  field ( readonly ) ReceiptId, RegId;
+  mapping for zfi_prmy_collect
+    {
+      ReceiptId      = receipt_id;
+      RegId          = reg_id;
+      BillSysId      = billsysid;
+      CollectionDept = collection_dept;
+      BranchId       = branch_id;
+      BillingCompid  = billing_compid;
+      AmountInr      = amount_inr;
+      DepositType    = deposit_type;
+      BillseriesCode = billseries_code;
+      BillseriesName = billseries_name;
+      Paytype        = paytype;
+      Crmid          = crmid;
+      Uhid           = uhid;
+      PatientName    = patient_name;
+      ReferanceNo    = referance_no;
+      ReceiptDate    = receiptdate;
+      formattedReceiptNo = formattedreceiptno;
+      Netram_Sys     = netram_sys;
+      Plant          = plant;
+      Company_Code   = company_code;
+      Business_Place = business_place;
+      Section_Code   = section_code;
+      Netwr          = netwr;
+      CreatedBy     = created_by;
+      CreateDate    = create_date;
+    }
+}

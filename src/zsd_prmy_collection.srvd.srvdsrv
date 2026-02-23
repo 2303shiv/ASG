@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service defination for Pharmacy collection'
+define service ZSD_PRMY_COLLECTION {
+  expose ZDD_PRMY_COLLECTION_PROJECTION;
+}

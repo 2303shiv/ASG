@@ -1,0 +1,5 @@
+@EndUserText.label: 'Billing hospital Service'
+define service ZSD_hospitalbilling_deep {
+  expose ZI_bill_header_projection;
+  expose ZI_bill_item_projection;
+}

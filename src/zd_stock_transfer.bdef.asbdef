@@ -1,0 +1,89 @@
+managed implementation in class zbp_d_stock_transfer unique;
+strict ( 2 );
+
+define behavior for ZD_stock_transfer //alias <alias_name>
+persistent table zfi_stock_trsfr
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  //  field ( readonly ) Pk_IssueId, Pk_IssueDetailid, Pk_branchid;
+
+  mapping for zfi_stock_trsfr
+    {
+      PK_IssueId               = pk_issueid;
+      PK_IssueDetailId         = pk_issuedetailid;
+      Pk_branchid              = pk_branchid;
+      Branch                   = branch;
+      IssueDate                = issue_date;
+      TranType                 = trantype;
+      FormattedIssueNo         = formattedissueno;
+      SellerBillingCompanyID   = sellerbillingcompanyid;
+      Seller                   = seller;
+      FromBranchID             = frombranchid;
+      Frombranch               = frombranch;
+      SellerGstno              = sellergstno;
+      BilltoBillingCompanyID   = billtobillingcompanyid;
+      Billto                   = billto;
+      GSTNoBillTo              = gstnobillto;
+      ToBranchID               = tobranchid;
+      Tobranch                 = tobranch;
+      ToState                  = tostate;
+      PK_ItemId                = pk_itemid;
+      ItemCode                 = itemcode;
+      SAPItemCode              = sapitemcode;
+      ItemName                 = itemname;
+      IOLModel                 = iolmodel;
+      IOLPower                 = iolpower;
+      Batchid                  = batchid;
+      BatchNo                  = batchno;
+      ExpDate                  = expdate;
+      IssuedQty                = issuedqty;
+      Rate                     = rate;
+      Mrp                      = mrp;
+      gst                      = gst;
+      BasicAmount              = basicamount;
+      DiscountAmount           = discountamount;
+      TotalTaxAmount           = totaltaxamount;
+      NetValue                 = netvalue;
+      IssueToDepartmentID      = issuetodepartmentid;
+      IssueToDepartment        = issuetodepartment;
+      RequistionDate           = requistiondate;
+      RequistionNo             = requistionno;
+      RequistionQty            = requistionqty;
+      InvoiceNo_FinalOutwardno = invoiceno_finaloutwardno;
+      InvoiceDate              = invoice_date;
+      BillToNameID             = billto_nameid;
+      BNItemNo                 = bill_itemno;
+      ItemGroup                = itemgroup;
+      ItemDescription          = item_des;
+      HSN                      = hsn;
+      Amount                   = amount;
+      TaxableAmount            = taxableamount;
+      TaxPercent               = taxpercent;
+      IGSTAmount               = igstamount;
+      CGSTAmount               = cgstamount;
+      SGSTAmount               = sgstamount;
+      NetAmount                = netamount;
+      DocumentName             = documentname;
+      WarehouseStore           = warehousestore;
+      ApprovalStatus           = approvalstatus;
+      IssueStatus              = issuestatus;
+      IsAccepted               = isaccepted;
+      AcceptedDatetime         = accepteddatetime;
+      Remarks                  = remarks;
+      FromCompanycode          = fromcompanycode;
+      FromPlant                = fromplant;
+      FromStorageloc           = fromstorageloc;
+      ToCompanycode            = tocompanycode;
+      ToPlant                  = toplant;
+      ToStorageloc             = tostorageloc;
+      Business_Place           = business_place;
+      Section_Code             = section_code;
+    }
+
+
+}

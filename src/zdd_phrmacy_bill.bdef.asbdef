@@ -1,0 +1,87 @@
+managed implementation in class zbp_dd_phrmacy_bill unique;
+strict ( 2 );
+
+define behavior for ZDD_Phrmacy_bill //alias <alias_name>
+persistent table zfi_phrmacy_bill
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  //  field ( readonly ) PkDetailid;
+
+  mapping for zfi_phrmacy_bill
+    {
+      PkDetailid                 = pk_detailid;
+      BillSysId                  = billsysid;
+      FkBillid                   = fk_billid;
+      FkBranchid                 = fk_branchid;
+      Branchname                 = branchname;
+      Region                     = region;
+      Billdate                   = billdate;
+      Billno                     = billno;
+      Crmid                      = crmid;
+      PkRegid                    = pk_regid;
+      Patientname                = patientname;
+      Mobileno                   = mobileno;
+      Doctorname                 = doctorname;
+      Consumetype                = consumetype;
+      Salestype                  = salestype;
+      PartyId                    = partyid;
+      PartyName                  = party_name;
+      PkItemid                   = pk_itemid;
+      Itemname                   = itemname;
+      SAPItemCode                = sapitem_code;
+      Batchid                    = batchid;
+      Batchno                    = batchno;
+      Barcode                    = barcode;
+      Iolmodel                   = iolmodel;
+      Iolpower                   = iolpower;
+      Expdate                    = expdate;
+      UnitField                  = unit_field;
+      CukyField                  = cuky_field;
+      Qty                        = qty;
+      Mrp                        = mrp;
+      Bill_TotalAmount           = bill_totalamount;
+      Bill_Discount              = bill_discount;
+      Bill_GSTAmount             = bill_gstamount;
+      Bill_NetAmount             = bill_netamount;
+      Bill_TotalPaid             = bill_totalpaid;
+      Taxamount                  = taxamount;
+      FormattedBillNo            = formattedbillno;
+      UHID                       = uhid;
+      ItemCode                   = itemcode;
+      HSNCODE                    = hsncode;
+      GSTRate                    = gstrate;
+      cgst                       = cgst;
+      sgst                       = sgst;
+      IGST                       = igst;
+      TotalGST                   = totalgst;
+      SalesInvoiceType           = salesinvoicetype;
+      B2BBillingCompanyAddressId = b2bbillingcompanyaddressid;
+      B2BCompanyId               = b2bcompanyid;
+      B2BBranchId                = b2bbranchid;
+      B2BDeptId                  = b2bdeptid;
+      B2BStoreName               = b2bstorename;
+      B2BBranchCode              = b2bbranchcode;
+      B2BBranchName              = b2bbranchname;
+      B2BBillingCompanyName      = b2bbillingcompanyname;
+      InorganicBranchName        = inorganicbranchname;
+      InorganicCompanyName       = inorganiccompanyname;
+      BusinessUnit               = businessunit;
+      Netram_Sys                 = netram_sys;
+      Plant                      = plant;
+      Company_Code               = company_code;
+      ToCompanyCode              = to_company;
+      ToPlant                    = to_plant;
+      Business_Place             = business_place;
+      Section_Code               = section_code;
+      CreateDate                 = create_date;
+      CreatedBy                  = created_by;
+    }
+
+
+
+}

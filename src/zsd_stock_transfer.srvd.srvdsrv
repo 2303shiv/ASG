@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for Stock Transfer'
+define service ZSD_Stock_Transfer {
+  expose ZP_Stock_transfer;
+}

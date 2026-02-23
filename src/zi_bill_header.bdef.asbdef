@@ -1,0 +1,27 @@
+managed implementation in class zbp_i_bill_header unique;
+strict ( 2 );
+
+define behavior for ZI_BILL_HEADER //alias <alias_name>
+persistent table zfibill_netram
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( readonly ) BillDate;
+  association _item { create; }
+}
+
+define behavior for ZI_BILL_ITEM //alias <alias_name>
+persistent table zfibill_netram
+lock dependent by _header
+authorization dependent by _header
+//etag master <field_name>
+{
+  update;
+  delete;
+  field ( readonly ) BillDetailId, BillId , BillDate;
+  association _header { }
+}

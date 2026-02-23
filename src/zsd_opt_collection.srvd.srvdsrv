@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Defination of Optical Collection'
+define service ZSD_OPT_COLLECTION {
+  expose ZDD_OPT_COLLECTION_PROJECTION;
+}

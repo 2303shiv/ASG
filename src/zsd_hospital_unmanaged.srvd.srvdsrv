@@ -1,0 +1,5 @@
+@EndUserText.label: 'Billing hospital Service'
+define service ZSD_Hospital_unmanaged {
+  expose ZI_BILL_HEADER_UNMANAGE as header;
+  expose ZI_BILL_ITEM_UNMANAE    as item;
+}
